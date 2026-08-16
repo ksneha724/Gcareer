@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Internships at Google - Google Careers</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Material Symbols -->
+    <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Your CSS -->
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<!-- ===TOP NAVBAR=== -->
+
+<header class="top-navbar">
+
+    <div class="navbar-left">
+
+        <button
+            id="menuButton"
+            class="menu-button"
+            type="button"
+            aria-label="Open menu">
+            <span class="material-symbols-outlined">
+                menu
+            </span>
+        </button>
+        <img src="{{ url_for('static', filename='images/googleIcon-DLu9dk7f (1).png') }}"alt="Google"class="google-logo">
+        <a href="https://www.google.com/about/careers/applications/" target="_blank">
+        <span class="career">
+        Careers
+    </span>
+    </a>
+    </div>
+    <div class="navbar-right">
+        <span class="nav-icon material-symbols-outlined">
+        <a href="https://support.google.com/googlecareers?_gl=1*93pl2j*_ga*MTUxOTU5MDI2OC4xNzgzMzQzNzc2*_ga_41NEC9ZD62*czE3ODY4OTg2NTQkbzQkZzEkdDE3ODY5MDExNzUkajckbDAkaDA.">
+            help
+        </a>
+        </span>
+        <a href="view-source:https://www.google.com/about/careers/applications/internships?utm_medium=resources&utm_source=careersonair&utm_campaign=careers-careersonair&src=Online/TOPs/NAUP%20Gather">
+            <span class="nav-icon material-symbols-outlined">
+                feedback
+            </span>
+        </a>
+        <a href="https://www.google.co.in/intl/en-GB/about/products">
+            <span class="nav-icon material-symbols-outlined">
+                apps
+            </span>
+        </a>
+        <a href="https://accounts.google.com/SignOutOptions?hl=en-GB&continue=https://www.google.com/about/careers/applications/internships%3Fsrc%3DOnline/TOPs/NAUP%2BGather&ec=GBRA6QE&_gl=1*30m2pv*_ga*MTUxOTU5MDI2OC4xNzgzMzQzNzc2*_ga_41NEC9ZD62*czE3ODY4OTg2NTQkbzQkZzEkdDE3ODY5MDE1NzMkajYwJGwwJGgw">
+            <span class="profile-icon">
+                S
+            </span>
+        </a>
+    </div>
+
+</header>
+<!-- ===SIDEBAR===== -->
+
+<aside id="sidebar" class="sidebar">
+
+    <div class="sidebar-header">
+        <img src="{{ url_for('static', filename='images/googleIcon-DLu9dk7f (1).png') }}"alt="Google"class="sidebar-logo">
+
+    </div>
+    <!-- HOME -->
+    <a href="https://www.google.com/about/careers/applications/?src=Online/TOPs/NAUP+Gather"class="sidebar-nav home-nav">
+        <img src="{{ url_for('static', filename='images/home.svg') }}"class="sidebar-icon"alt="Home">
+        <span>Home</span>
+    </a>
+    <!-- JOBS -->
+    <div class="sidebar-nav-container">
+        <button class="sidebar-nav menu-parent"data-menu="jobs"type="button">
+            <div class="sidebar-nav-left">
+                <img src="{{ url_for('static', filename='images/jobbag1.svg') }}"class="sidebar-icon"alt="Jobs">
+                <span>Jobs</span>
+            </div>
+            <span class="material-symbols-outlined sidebar-arrow">
+                expand_more
+            </span>
+        </button>
+        <div id="jobs-menu" class="submenu">
+            <a href="https://www.google.com/about/careers/applications/jobs/recommendations?src=Online/TOPs/NAUP+Gather">
+                Job search
+            </a>
+            <a href="https://www.google.com/about/careers/applications/jobs/recommendations?utm_medium=resources&utm_source=careersonair&utm_campaign=careers-careersonair&src=Online/TOPs/NAUP%20Gather">
+                Recommended jobs
+            </a>
+            <a href="https://www.google.com/about/careers/applications/jobs/saved?utm_medium=resources&utm_source=careersonair&utm_campaign=careers-careersonair&src=Online/TOPs/NAUP%20Gather">
+                Saved jobs
+            </a>
+            <a href="https://www.google.com/about/careers/applications/jobs/alerts?src=Online/TOPs/NAUP+Gather">
+                Job alerts
+            </a>
+            <a href="https://www.google.com/about/careers/applications/ai?src=Online/TOPs/NAUP+Gather">
+                AI at Google
+            </a>
+        </div>
+    </div>
+    <!-- STUDENTS -->
+    <div class="sidebar-nav-container">
+        <button class="sidebar-nav menu-parent"data-menu="students"type="button">
+            <div class="sidebar-nav-left">
+                <img src="{{ url_for('static', filename='images/cap.svg') }}" class="sidebar-icon"alt="Students">
+                <span>Students</span>
+            </div>
+            <span class="material-symbols-outlined sidebar-arrow">
+                expand_more
+            </span>
+        </button>
+        <div id="students-menu" class="submenu">
+
+            <a href="https://www.google.com/about/careers/applications/internships?src=Online/TOPs/NAUP+Gather">
+                Students
+            </a>
+
+            <a href="{{ url_for('internships') }}">
+                Internships
+            </a>
+
+            <a href="https://www.google.com/about/careers/applications/early-career?src=Online/TOPs/NAUP+Gather">
+                Early Career
+            </a>
+
+            <a href="https://www.google.com/about/careers/applications/buildyourfuture/apprenticeships?src=Online/TOPs/NAUP+Gather">
+                Apprenticeships
+            </a>
+
+            <a href="https://www.google.com/about/careers/applications/buildyourfuture?src=Online/TOPs/NAUP+Gather">
+                Build Your Future
+            </a>
+
+            <a href="https://www.google.com/about/careers/applications/stories/applying-to-google?src=Online/TOPs/NAUP+Gather">
+                Applying to Google
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- HOW WE WORK -->
+
+    <div class="sidebar-nav-container">
+        <button class="sidebar-nav menu-parent" data-menu="work" type="button">
+           
+            <div class="sidebar-nav-left">
+                <img src="{{ url_for('static', filename='images/tool.svg') }}" class="sidebar-icon" alt="How we work">
+                <span>How we work</span>
+            </div>
+            <span class="material-symbols-outlined sidebar-arrow">
+                expand_more
+            </span>
+        </button>
+        <div id="work-menu" class="submenu">
+            <a href="https://www.google.com/about/careers/applications/teams?src=Online/TOPs/NAUP+Gather">
+                Teams
+            </a>
+
+            <a href="https://www.google.com/about/careers/applications/locations?src=Online/TOPs/NAUP+Gather">
+                Locations
+            </a>
+
+            <a href="https://www.google.com/about/careers/applications/benefits?src=Online/TOPs/NAUP+Gather">
+                Benefits
+            </a>
+
+            <a href="https://www.google.com/about/careers/applications/programs/people-with-disabilities?src=Online/TOPs/NAUP+Gather">
+                People with disabilities
+            </a>
+
+            <a href="https://www.google.com/about/careers/applications/programs/veterans?src=Online/TOPs/NAUP+Gather">
+                Veterans
+            </a>
+
+        </div>
+
+    </div>
+    <!-- HOW WE HIRE -->
+
+    <div class="sidebar-nav-container">
+        <button class="sidebar-nav menu-parent"data-menu="hire"type="button">
+            
+            <div class="sidebar-nav-left">
+                <img src="{{ url_for('static', filename='images/tool.svg') }}"class="sidebar-icon"alt="How we hire">
+                <span>How we hire</span>
+            </div>
+
+            <span class="material-symbols-outlined sidebar-arrow">
+                expand_more
+            </span>
+
+        </button>
+
+
+        <div id="hire-menu" class="submenu">
+            <a href="https://www.google.com/about/careers/applications/how-we-hire?src=Online/TOPs/NAUP+Gather">
+                Hiring Process
+            </a>
+
+            <a href="https://www.google.com/about/careers/applications/interview-tips?src=Online/TOPs/NAUP+Gather">
+                Interview Prep
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- YOUR CAREER -->
+
+    <div class="sidebar-nav-container">
+
+        <button class="sidebar-nav menu-parent" data-menu="career" type="button" >
+
+            <div class="sidebar-nav-left">
+
+                <img src="{{ url_for('static', filename='images/man.svg') }}" class="sidebar-icon" alt="Your Career" >
+                <span>Your Career</span>
+            </div>
+            <span class="material-symbols-outlined sidebar-arrow">
+                expand_more
+            </span>
+
+        </button>
+        <div id="career-menu" class="submenu">
+            <a href="https://www.google.com/about/careers/applications/dashboard?src=Online/TOPs/NAUP+Gather">
+                Applications
+            </a>
+
+            <a href="https://www.google.com/about/careers/applications/profile?src=Online/TOPs/NAUP+Gather">
+                Careers profiles
+            </a>
+
+        </div>
+
+    </div>
+
+</aside>
+
+<!-- ===MAIN CONTENT=== -->
+
+<main class="page-content">
+
+    <!-- HERO -->
+    <section class="page-hero">
+
+        <h1>
+            Internships at Google
+        </h1>
+
+        <p>
+            Google interns work across the company — in roles such as
+            software engineering, AI/ML research, business, design, and
+            more — to help build products used by billions.
+        </p>
+
+        <a
+            href="https://www.google.com/about/careers/applications/stories/applying-to-google?src=Online/TOPs/NAUP+Gather"
+            class="cta-btn">
+            Learn about our intern hiring process
+        </a>
+
+    </section>
+    <!-- IMAGE SLIDER -->
+
+    <section class="slider">
+
+        <div class="slide-track">
+
+            <img src="{{ url_for('static', filename='images/1.png') }}"
+                alt="Google internship">
+
+            <img
+                src="{{ url_for('static', filename='images/2.png') }}"
+                alt="Google internship">
+
+            <img
+                src="{{ url_for('static', filename='images/3.png') }}"
+                alt="Google internship">
+
+            <img
+                src="{{ url_for('static', filename='images/4.png') }}"
+                alt="Google internship">
+
+            <img
+                src="{{ url_for('static', filename='images/5.png') }}"
+                alt="Google internship">
+
+            <img
+                src="{{ url_for('static', filename='images/6.png') }}"
+                alt="Google internship">
+
+            <!-- DUPLICATE -->
+
+            <img
+                src="{{ url_for('static', filename='images/1.png') }}"
+                alt="">
+
+            <img
+                src="{{ url_for('static', filename='images/2.png') }}"
+                alt="">
+
+            <img
+                src="{{ url_for('static', filename='images/3.png') }}"
+                alt="">
+
+            <img
+                src="{{ url_for('static', filename='images/4.png') }}"
+                alt="">
+
+            <img
+                src="{{ url_for('static', filename='images/5.png') }}"
+                alt="">
+
+            <img
+                src="{{ url_for('static', filename='images/6.png') }}"
+                alt="">
+
+        </div>
+
+    </section>
+
+    <!-- ==INTERNSHIP PROGRAMS== -->
+
+    <section class="internships-section">
+
+        <h2 class="section-title">
+            Our internship programs
+        </h2>
+
+        <p class="section-subtitle">
+            Building world-changing products requires people from all
+            disciplines. No matter your field of study, there's a team
+            for you at Google.
+        </p>
+        <div class="cards-grid">
+            <!-- ENGINEERING -->
+            <article class="card">
+
+                <img
+                    src="{{ url_for('static', filename='images/1.png') }}"
+                    alt="Engineering and technical">
+
+                <div class="card-body">
+
+                    <h3>
+                        Engineering and technical
+                    </h3>
+
+                    <p>
+                        Our technical internships cover everything from
+                        improving our search algorithms to building scalable
+                        cloud infrastructure. With an engineering or design
+                        internship at Google, you'll contribute to real-world
+                        projects that impact users globally.
+                    </p>
+
+                    <div class="card-links">
+
+                        <a href="https://www.google.com/about/careers/applications/students/engineering-and-technical-internships/?src=Online/TOPs/NAUP+Gather">
+                            Learn more
+                        </a>
+
+                        <a href="https://www.google.com/about/careers/applications/jobs/results/?category=DATA_CENTER_OPERATIONS&category=DEVELOPER_RELATIONS&category=HARDWARE_ENGINEERING&category=INFORMATION_TECHNOLOGY&category=MANUFACTURING_SUPPLY_CHAIN&category=NETWORK_ENGINEERING&category=PRODUCT_MANAGEMENT&category=PROGRAM_MANAGEMENT&category=SOFTWARE_ENGINEERING&category=TECHNICAL_INFRASTRUCTURE_ENGINEERING&category=TECHNICAL_SOLUTIONS&category=TECHNICAL_WRITING&category=USER_EXPERIENCE&jex=ENTRY_LEVEL&target_level=INTERN_AND_APPRENTICE&src=Online/TOPs/NAUP+Gather">
+                            Find jobs
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </article>
+            <!-- RESEARCH -->
+
+            <article class="card">
+
+                <img
+                    src="{{ url_for('static', filename='images/2.png') }}"
+                    alt="Research">
+
+                <div class="card-body">
+
+                    <h3>Research</h3>
+                    <p>
+                        Curious, analytical, and ready to push the
+                        boundaries of what's possible? Work on the
+                        cutting-edge of technology bringing breakthroughs
+                        to billions.
+                    </p>
+
+                    <div class="card-links">
+
+                        <a href="https://www.google.com/about/careers/applications/research-internships/?src=Online/TOPs/NAUP+Gather">
+                            Learn more
+                        </a>
+
+                        <a href="https://www.google.com/about/careers/applications/jobs/results?q=%22Research+intern%22+OR+%22Research+Scientist%22+OR+%22student+researcher%22&target_level=INTERN_AND_APPRENTICE&degree=PURSUING_DEGREE&src=Online/TOPs/NAUP+Gather">
+                            Find jobs
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- BUSINESS -->
+            <article class="card">
+
+                <img
+                    src="{{ url_for('static', filename='images/3.png') }}"
+                    alt="Business">
+
+                <div class="card-body">
+
+                    <h3>Business</h3>
+
+                    <p>
+                        Deliver the insights we use to innovate, equip
+                        businesses with the tools to grow, connect users
+                        to our products, or build workplace that helps
+                        Google thrive.
+                    </p>
+
+                    <div class="card-links">
+
+                        <a href="https://www.google.com/about/careers/applications/students/business-internships/?src=Online/TOPs/NAUP+Gather">
+                            Learn more
+                        </a>
+
+                        <a href="https://www.google.com/about/careers/applications/jobs/results/?category=ADMINISTRATIVE&category=BUSINESS_STRATEGY&category=FINANCE&category=LEGAL&category=MARKETING&category=PARTNERSHIPS&category=PEOPLEOPS&category=PRODUCT_SUPPORT&category=PROGRAM_MANAGEMENT&category=REAL_ESTATE&category=SALES&category=SALES_OPERATIONS&jex=ENTRY_LEVEL&target_level=INTERN_AND_APPRENTICE&src=Online/TOPs/NAUP+Gather">
+                            Find jobs
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- ====BENEFITS==== -->
+
+    <section class="benefit-section">
+
+        <h2 class="section-title">
+            Why intern at Google?
+        </h2>
+        <div class="cards-grid">
+
+            <article class="card">
+
+                <div class="card-body">
+
+                    <h3>Develop your skills</h3>
+                    <p>
+                        Dive into a dynamic and fast-moving environment
+                        where you'll tackle challenging projects and
+                        continuously expand your capabilities.
+                    </p>
+
+                </div>
+
+            </article>
+
+            <article class="card">
+
+                <div class="card-body">
+
+                    <h3>
+                        Make meaningful contributions
+                    </h3>
+
+                    <p>
+                        From day one, you'll drive improvements to our
+                        products and processes, contributing directly
+                        to the tools and technologies used by billions
+                        worldwide.
+                    </p>
+
+                </div>
+
+            </article>
+
+            <article class="card">
+
+                <div class="card-body">
+
+                    <h3>
+                        Receive world-class mentorship
+                    </h3>
+
+                    <p>
+                        An internship at Google offers the opportunity
+                        to learn from the best. Here, you'll receive
+                        mentorship from leaders in the industry who are
+                        committed to your growth and success.
+                    </p>
+
+                </div>
+
+            </article>
+
+            <article class="card">
+
+                <div class="card-body">
+
+                    <h3>
+                        Join a brilliant community
+                    </h3>
+
+                    <p>
+                        Work alongside a cohort of other talented interns
+                        and employees who are just as passionate and driven
+                        as you are.
+                    </p>
+
+                </div>
+
+            </article>
+
+            <article class="card">
+
+                <div class="card-body">
+
+                    <h3>
+                        Our compensation and rewards
+                    </h3>
+
+                    <p>
+                        Your work will be rewarded. Interns receive
+                        competitive compensation, benefits, and perks.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- ===IMAGE SECTION=== -->
+
+    <section class="image-list-section">
+
+        <div class="cards-grid">
+
+            <div class="image-card">
+
+                <img
+                    src="{{ url_for('static', filename='images/4.png') }}"
+                    alt="Google internship">
+
+            </div>
+            <div class="image-card">
+
+                <img
+                    src="{{ url_for('static', filename='images/5.png') }}"
+                    alt="Google internship">
+
+            </div>
+            <div class="image-card">
+
+                <img
+                    src="{{ url_for('static', filename='images/7.png') }}"
+                    alt="Google internship">
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ===FAQ=== -->
+
+    <section class="faqs-section">
+
+        <div class="faq-content">
+
+            <h2>
+                Google internship FAQs
+            </h2>
+
+            <p>
+                Want to learn more about internships at Google?
+                Get answers to our most commonly asked questions!
+            </p>
+
+            <a href="https://www.google.com/about/careers/applications/stories/google-internship-faqs/?e=72477625&src=Online/TOPs/NAUP+Gather"class="cta-btn">Learn more</a>
+        </div>
+        <img
+            src="{{ url_for('static', filename='images/7.png') }}"
+            alt="Google internship FAQs">
+
+    </section>
+
+    <!-- ==FOOTER== -->
+
+    <footer class="footer">
+
+        <div class="footer-top">
+
+            <p>
+                Follow Life at Google on
+            </p>
+
+            <div class="social-icons">
+
+                <a href="https://www.instagram.com/lifeatgoogle/" aria-label="Instagram">
+                    <i class="fa-brands fa-square-instagram"></i>
+                </a>
+
+                <a href="https://twitter.com/lifeatgoogle" aria-label="Twitter">
+                    <i class="fa-brands fa-twitter"></i>
+                </a>
+
+                <a href="https://www.youtube.com/lifeatgoogle" aria-label="YouTube">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/company/google/jobs/" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+
+                <a href="https://www.facebook.com/lifeatgoogle/" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-middle">
+
+            <div class="footer-column">
+
+                <h3>
+                    More about us
+                </h3>
+
+                <a href="https://about.google/">
+                    About us
+                </a>
+
+                <a href="https://about.google/contact-google/">
+                    Contact us
+                </a>
+
+                <a href="https://blog.google/press/">
+                    Press
+                </a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>
+                    Related Information
+                </h3>
+
+                <a href="https://abc.xyz/investor/">
+                    Investor relations
+                </a>
+
+                <a href="https://blog.google/">
+                    Blog
+                </a>
+
+            </div>
+
+            <div class="equal-opportunity">
+
+                <h3>
+                    Equal Opportunity
+                </h3>
+
+                <p>
+                    Google is proud to be an equal opportunity and
+                    affirmative action employer. We are committed to
+                    building a workforce that is representative of the
+                    users we serve, creating a culture of belonging,
+                    and providing an equal employment opportunity.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <a href="https://www.google.com/">
+                <img src="{{ url_for('static', filename='images/googleIcon-DLu9dk7f (1).png') }}"
+                    alt="Google"
+                    class="footer-logo">
+            </a>
+
+            <div class="footer-links">
+
+                <a href="https://policies.google.com/privacy">
+                    Privacy
+                </a>
+
+                <a href="https://www.google.com/about/careers/applications/privacy-policy">
+                    Applicant &amp; Candidate Privacy
+                </a>
+
+                <a href="https://policies.google.com/terms">
+                    Terms
+                </a>
+
+            </div>
+
+
+            <div class="footer-help">
+
+                <span class="material-symbols-outlined">
+                    help
+                </span>
+                <a href="https://support.google.com/googlecareers/#topic=6095159">Help</a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</main>
+
+
+<!-- JavaScript -->
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
